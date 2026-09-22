@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0169-majority-element) |
+| [0300-longest-increasing-subsequence](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0322-coin-change) |
 | [0867-transpose-matrix](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0867-transpose-matrix) |
 | [0877-stone-game](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0877-stone-game) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0300-longest-increasing-subsequence](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [2498-frog-jump-ii](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/2498-frog-jump-ii) |
 ## Bit Manipulation
 |  |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0070-climbing-stairs) |
+| [0300-longest-increasing-subsequence](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0322-coin-change) |
 | [0877-stone-game](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0877-stone-game) |
 ## Game Theory
@@ -189,4 +192,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0322-coin-change) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
