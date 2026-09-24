@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0020-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0412-fizz-buzz](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0412-fizz-buzz) |
+| [1143-longest-common-subsequence](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Heap (Priority Queue)
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0322-coin-change) |
 | [0877-stone-game](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0877-stone-game) |
+| [1143-longest-common-subsequence](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/1143-longest-common-subsequence) |
 ## Game Theory
 |  |
 | ------- |
@@ -208,4 +210,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
