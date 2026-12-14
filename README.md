@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0018-4sum) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0001-two-sum) |
 | [0037-sudoku-solver](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0037-sudoku-solver) |
 | [0169-majority-element](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0169-majority-element) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
