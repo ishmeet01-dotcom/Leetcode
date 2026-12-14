@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0242-valid-anagram) |
 | [0905-sort-array-by-parity](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0020-valid-parentheses) |
 | [0072-edit-distance](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0072-edit-distance) |
 | [0151-reverse-words-in-a-string](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0242-valid-anagram](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0412-fizz-buzz) |
 | [1143-longest-common-subsequence](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0037-sudoku-solver) |
 | [0169-majority-element](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0242-valid-anagram) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
