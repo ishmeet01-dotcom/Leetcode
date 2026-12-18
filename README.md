@@ -82,6 +82,7 @@ My leetcode journey.
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0018-4sum) |
@@ -130,6 +131,7 @@ My leetcode journey.
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0072-edit-distance) |
@@ -168,6 +170,7 @@ My leetcode journey.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0072-edit-distance) |
 | [0300-longest-increasing-subsequence](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0300-longest-increasing-subsequence) |
@@ -243,4 +246,8 @@ My leetcode journey.
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/1143-longest-common-subsequence) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
