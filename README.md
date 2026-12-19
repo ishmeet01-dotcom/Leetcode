@@ -10,6 +10,7 @@ My leetcode journey.
 | [0066-plus-one](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
+| [0202-happy-number](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0412-fizz-buzz) |
 | [0877-stone-game](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0877-stone-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -90,6 +91,7 @@ My leetcode journey.
 | [0125-valid-palindrome](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0202-happy-number) |
 | [0905-sort-array-by-parity](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0905-sort-array-by-parity) |
 ## Sorting
 |  |
@@ -153,6 +155,7 @@ My leetcode journey.
 | [0037-sudoku-solver](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0242-valid-anagram) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -250,4 +253,8 @@ My leetcode journey.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0005-longest-palindromic-substring) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/ishmeet01-dotcom/Leetcode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
